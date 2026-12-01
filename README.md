@@ -69,6 +69,24 @@ Do not submit prompt dumps, copied paywalled content, spam, affiliate promotions
 
 Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) before opening a PR. First-time contributors are especially welcome—look for issues labeled `good first issue`.
 
+## Join the community
+
+PromptForge is an open-source project, and contributions from the community are welcome!
+
+ You can help by:
+
+- Adding useful, tested AI prompts
+- Improving existing prompts
+- Fixing documentation
+- Suggesting new prompt categories
+- Reviewing contributions
+
+New to open source? Look for issues labeled good first issue in the Issues tab.
+
+Every meaningful contribution helps make PromptForge better for everyone.
+
+Ready to contribute? Choose an issue and submit your first pull request!
+
 ## Community
 
 - Issues: report a problem, suggest a prompt, or discuss improvements.
