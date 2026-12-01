@@ -52,4 +52,4 @@ Do not submit prompts that facilitate violence, cyber abuse, fraud, harassment, 
 
 ## Need help?
 
-Open an issue or start a discussion. If you're unsure where a prompt belongs, ask before spending time on it.
+If you're unsure where a prompt belongs or how to contribute, open an issue in this repository. Maintainers will be happy to help you get started.
